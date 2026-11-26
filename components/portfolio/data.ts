@@ -63,6 +63,15 @@ export const schools: School[] = [
 
 export const projects: Project[] = [
   {
+    title: "Through the Looking-Glass Chess Interactive",
+    description:
+      "I created an illustrated chessboard that lets readers follow Alice from pawn to queen, moving through Lewis Carroll’s story one move at a time.",
+    accent: "var(--accent)",
+    featured: true,
+    link: "/projects/through-the-looking-glass/",
+    tags: ["Chess", "Interactive Storytelling"]
+  },
+  {
     title: "Macroeconomic Data Pipeline - World Bank Dataset",
     description:
       "I built a pipeline that discovers and groups high-quality indicators using rules-based logic and artificial intelligence, generates metadata, and performs ETL for macroeconomic data from the World Bank API. The dataset has 15k+ views and 3k+ downloads.",
